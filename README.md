@@ -44,8 +44,8 @@ I build thoughtfully engineered applications that balance strong backend foundat
 
 * **Email:** [kumkum19305@gmail.com](mailto:kumkum19305@gmail.com)
 * **GitHub:** [[https://github.com/Kumkum41963/](https://github.com/Kumkum41963)]
-* **LinkedIn:** [(add link)](https://www.linkedin.com/in/kumkum41963/)
-* **Portfolio:** (add link)
+* **LinkedIn:** [https://www.linkedin.com/in/kumkum41963/](https://www.linkedin.com/in/kumkum41963/)
+* **Portfolio:** [https://portfolio-virid-seven-45.vercel.app/](https://portfolio-virid-seven-45.vercel.app/)
 
 ---
 
