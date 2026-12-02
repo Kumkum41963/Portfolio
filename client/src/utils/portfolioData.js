@@ -28,7 +28,7 @@ export const portfolioData = {
             degree: "B. Tech in Electronics and Communication Engineering",
             duration: "2023 – 2027",
             location: "Delhi, India",
-            result: "CGPA: 8.50"
+            result: "SGPA: 9.24"
         },
         {
             institution: "Greenway Modern Sr. Sec, XII",
@@ -124,6 +124,29 @@ export const portfolioData = {
             tags: ["Node.js", "React", "MongoDB", "Inngest", "Gemini API"],
             links: { live: "https://lab-sync.vercel.app/", source: "https://github.com/Kumkum41963/LabSync/tree/main" },
         },
+
+        {
+            id: nanoid(),
+            title: "ShopLens: Customer Shopping Behavior Analysis",
+            description:
+                "End-to-end customer analytics pipeline cleaning 3,900+ records in Python, querying segments and repeat-buyer loyalty in PostgreSQL, and visualizing 4+ KPIs (revenue, order value, ratings) in Power BI.",
+            image: "/project-shoplens.png",
+            tags: ["Python", "PostgreSQL", "Power BI", "SQL"],
+            links: {
+                //   live: "https://github.com/Kumkum41963/Customer_Shopping_Behavior_Analytics",
+                source: "https://github.com/Kumkum41963/Customer_Shopping_Behavior_Analytics",
+            },
+        },
+
+        {
+            id: nanoid(),
+            title: "TNP Agent: DB Auto Build and Forms",
+            description: "An automated placement workflow agent that ingests company-specific database templates, generates tailored Google Forms for student data collection, and automatically structures responses into the required corporate format.",
+            image: "/project-tnp-agent.png",
+            tags: ["Python", "FastAPI", "Google Forms API", "Google Drive API", "Google Sheet API", "Automation", "Ollama", "Langraph"],
+            links: { live: "#", source: "https://github.com/Kumkum41963/Tnp_Agent/tree/main" },
+        },
+        
         {
             id: nanoid(),
             title: "Camp-Around: Campus Discovery",
@@ -132,14 +155,6 @@ export const portfolioData = {
             tags: ["Node.js", "Express", "MongoDB", "EJS"],
             links: { live: "https://camps-around.onrender.com/login", source: "https://github.com/Kumkum41963/Spot-Vibe" },
         },
-        {
-            id: nanoid(),
-            title: "TNP Agent: DB Auto Build and Forms",
-            description: "An automated placement workflow agent that ingests company-specific database templates, generates tailored Google Forms for student data collection, and automatically structures responses into the required corporate format.",
-            image: "/project-tnp-agent.png",
-            tags: ["Python", "FastAPI", "Google Forms API", "Google Drive API", "Google Sheet API", "Automation", "Ollama", "Langraph"],
-            links: { live: "#", source: "https://github.com/Kumkum41963/Tnp_Agent/tree/main" },
-        }
     ],
 
     contact: {
